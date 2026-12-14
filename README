@@ -1,0 +1,17 @@
+shelf: a reader for the library in ~/Data, in a browser
+
+a folder is a list, a folder holding a README.md a subject with its
+stages, and a file opens beside them: markdown drawn, a pdf by pdf.js,
+paper or dark, an epub as it is written. a tick marks what is read,
+and a subject is taken up where it was left. on the tablet it runs
+offline, served by quark.mjs, the library copied by pull.
+
+    shelf.html     the reader, one file
+    shelf/shelf    serves it: shelf/shelf, then localhost:8080/shelf.html
+    shelf/run.mjs  its check, in chrome: node shelf/run.mjs
+    shelf/tablet   the tablet: bootstrap, pull and keep
+    page.html      the skeleton a page starts from; deck.html, a deck's
+    design         the page's side: the node contract, and why it only reads
+
+it left sys, where it was medium/, for it is a program of its own; sys
+reads the library in the terminal (fm, ol, o).
